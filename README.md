@@ -3,7 +3,7 @@
 A mod for **Hello Neighbor** (Steam): **you play Rayman** from *Rayman 3: Hoodlum Havoc*, with his own look, moves and
 sounds. The Neighbor is **Razoff**.
 
-<!-- video / screenshots here -->
+<img width="2560" height="1440" alt="Screenshot (3902)" src="https://github.com/user-attachments/assets/4f38c4dd-4b99-4916-89c6-b6cad0cc391b" />
 
 ## What's in it
 - Rayman's own body, animations and sounds from Rayman 3. Jump, hold Space in the air for the helicopter.
@@ -42,7 +42,7 @@ sounds. The Neighbor is **Razoff**.
 - Logs: `Hello Neighbor\HelloNeighbor\Binaries\Win64\rayman_lua.log`. Please attach it when you report a problem.
 
 ## Credits
-Made by Gaming with ACK. Built with the help of an AI coding agent (Claude Code, Anthropic). The mod's code is under the
+Made by Gaming with ACK. Built with the help of an AI coding agent. The mod's code is under the
 MIT licence; third-party software in the package is listed in `THIRD-PARTY-NOTICES.txt` inside the zip.
 
 Unofficial fan mod, free of charge, not affiliated with or endorsed by Ubisoft, tinyBuild or Dynamic Pixels. Rayman and
